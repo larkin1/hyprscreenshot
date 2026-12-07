@@ -41,6 +41,40 @@ I18n::CEngine::CEngine(const std::string& locale) : m_locale(locale) {
     m_engine.registerEntry("en_US", TXT_KEY_ERROR_STDOUT, "Couldn't write the image to stdout: {error}");
     m_engine.registerEntry("en_US", TXT_KEY_ERROR_OCR, "Couldn't recognize the text: {error}");
 
+    // fr_FR (French)
+    m_engine.registerEntry("fr_FR", TXT_KEY_TOOLBAR_COPY, "Copier");
+    m_engine.registerEntry("fr_FR", TXT_KEY_TOOLBAR_SAVE, "Enregistrer");
+    m_engine.registerEntry("fr_FR", TXT_KEY_TOOLBAR_COPY_AND_SAVE, "Copier et enregistrer");
+    m_engine.registerEntry("fr_FR", TXT_KEY_TOOLBAR_DONE, "Terminé");
+
+    m_engine.registerEntry("fr_FR", TXT_KEY_OCR_NO_TEXT, "Aucun texte détecté");
+
+    m_engine.registerEntry("fr_FR", TXT_KEY_SETTINGS_ROUNDING, "Coins arrondis");
+    m_engine.registerEntry("fr_FR", TXT_KEY_SETTINGS_SHADOW, "Ombre");
+    m_engine.registerEntry("fr_FR", TXT_KEY_SETTINGS_NOTIFY, "Notification");
+    m_engine.registerEntry("fr_FR", TXT_KEY_SETTINGS_OCR, "Reconnaissance de texte");
+    m_engine.registerEntry("fr_FR", TXT_KEY_SETTINGS_NO_LANGUAGES, "Aucune langue installée");
+
+    m_engine.registerEntry("fr_FR", TXT_KEY_NOTIF_SAVED_AND_COPIED, "Enregistré et copié !");
+    m_engine.registerEntry("fr_FR", TXT_KEY_NOTIF_SAVED, "Enregistré !");
+    m_engine.registerEntry("fr_FR", TXT_KEY_NOTIF_COPIED, "Copié !");
+    m_engine.registerEntry("fr_FR", TXT_KEY_NOTIF_DONE, "Terminé !");
+    m_engine.registerEntry("fr_FR", TXT_KEY_NOTIF_FAILED, "Échec de la capture d'écran");
+    m_engine.registerEntry("fr_FR", TXT_KEY_NOTIF_STILL_COPIED, "L'image a tout de même été copiée");
+    m_engine.registerEntry("fr_FR", TXT_KEY_NOTIF_STILL_SAVED, "L'image a tout de même été enregistrée : {path}");
+
+    m_engine.registerEntry("fr_FR", TXT_KEY_ERROR_BACKEND, "Impossible de créer un backend");
+    m_engine.registerEntry("fr_FR", TXT_KEY_ERROR_NO_OUTPUTS, "Impossible de capturer un écran");
+    m_engine.registerEntry("fr_FR", TXT_KEY_ERROR_LAYER, "Impossible d'ouvrir un calque. Votre compositeur prend-il en charge layer-shell ?");
+    m_engine.registerEntry("fr_FR", TXT_KEY_ERROR_TARGET, "Impossible de prendre la capture d'écran : {error}");
+    m_engine.registerEntry("fr_FR", TXT_KEY_ERROR_COMPOSE, "Impossible de créer l'image : {error}");
+    m_engine.registerEntry("fr_FR", TXT_KEY_ERROR_ENCODE, "Impossible d'encoder l'image : {error}");
+    m_engine.registerEntry("fr_FR", TXT_KEY_ERROR_COPY, "Impossible de copier l'image : {error}");
+    m_engine.registerEntry("fr_FR", TXT_KEY_ERROR_COPY_TEXT, "Impossible de copier le texte : {error}");
+    m_engine.registerEntry("fr_FR", TXT_KEY_ERROR_SAVE, "Impossible d'enregistrer l'image : {error}");
+    m_engine.registerEntry("fr_FR", TXT_KEY_ERROR_STDOUT, "Impossible d'écrire l'image sur la sortie standard : {error}");
+    m_engine.registerEntry("fr_FR", TXT_KEY_ERROR_OCR, "Impossible de reconnaître le texte : {error}");
+
     // ja_JP (Japanese)
     m_engine.registerEntry("ja_JP", TXT_KEY_TOOLBAR_COPY, "コピー");
     m_engine.registerEntry("ja_JP", TXT_KEY_TOOLBAR_SAVE, "保存");
@@ -108,6 +142,74 @@ I18n::CEngine::CEngine(const std::string& locale) : m_locale(locale) {
     m_engine.registerEntry("pl_PL", TXT_KEY_ERROR_SAVE, "Nie udało się zapisać obrazu: {error}");
     m_engine.registerEntry("pl_PL", TXT_KEY_ERROR_STDOUT, "Nie udało się wypisać obrazu na stdout: {error}");
     m_engine.registerEntry("pl_PL", TXT_KEY_ERROR_OCR, "Nie udało się rozpoznać tekstu: {error}");
+
+    // sr_RS (Serbian)
+    m_engine.registerEntry("sr_RS", TXT_KEY_TOOLBAR_COPY, "Копирај");
+    m_engine.registerEntry("sr_RS", TXT_KEY_TOOLBAR_SAVE, "Сачувај");
+    m_engine.registerEntry("sr_RS", TXT_KEY_TOOLBAR_COPY_AND_SAVE, "Копирај и сачувај");
+    m_engine.registerEntry("sr_RS", TXT_KEY_TOOLBAR_DONE, "Готово");
+
+    m_engine.registerEntry("sr_RS", TXT_KEY_OCR_NO_TEXT, "Текст није пронађен");
+
+    m_engine.registerEntry("sr_RS", TXT_KEY_SETTINGS_ROUNDING, "Заобљени углови");
+    m_engine.registerEntry("sr_RS", TXT_KEY_SETTINGS_SHADOW, "Сенка");
+    m_engine.registerEntry("sr_RS", TXT_KEY_SETTINGS_NOTIFY, "Обавештење");
+    m_engine.registerEntry("sr_RS", TXT_KEY_SETTINGS_OCR, "Препознавање текста");
+    m_engine.registerEntry("sr_RS", TXT_KEY_SETTINGS_NO_LANGUAGES, "Нема инсталираних језика");
+
+    m_engine.registerEntry("sr_RS", TXT_KEY_NOTIF_SAVED_AND_COPIED, "Сачувано и копирано!");
+    m_engine.registerEntry("sr_RS", TXT_KEY_NOTIF_SAVED, "Сачувано!");
+    m_engine.registerEntry("sr_RS", TXT_KEY_NOTIF_COPIED, "Копирано!");
+    m_engine.registerEntry("sr_RS", TXT_KEY_NOTIF_DONE, "Готово!");
+    m_engine.registerEntry("sr_RS", TXT_KEY_NOTIF_FAILED, "Снимак екрана неуспешан");
+    m_engine.registerEntry("sr_RS", TXT_KEY_NOTIF_STILL_COPIED, "Ипак је копиран");
+    m_engine.registerEntry("sr_RS", TXT_KEY_NOTIF_STILL_SAVED, "Ипак је сачуван: {path}");
+
+    m_engine.registerEntry("sr_RS", TXT_KEY_ERROR_BACKEND, "Неуспешно креирање бекенда");
+    m_engine.registerEntry("sr_RS", TXT_KEY_ERROR_NO_OUTPUTS, "Неуспешно хватање излаза");
+    m_engine.registerEntry("sr_RS", TXT_KEY_ERROR_LAYER, "Неуспешно отварање слоја. Да ли ваш композитор подржава layer-shell?");
+    m_engine.registerEntry("sr_RS", TXT_KEY_ERROR_TARGET, "Неуспешан снимак екрана: {error}");
+    m_engine.registerEntry("sr_RS", TXT_KEY_ERROR_COMPOSE, "Неуспешно креирање слике: {error}");
+    m_engine.registerEntry("sr_RS", TXT_KEY_ERROR_ENCODE, "Неуспешно енкодирање слике: {error}");
+    m_engine.registerEntry("sr_RS", TXT_KEY_ERROR_COPY, "Неуспешно копирање слике: {error}");
+    m_engine.registerEntry("sr_RS", TXT_KEY_ERROR_COPY_TEXT, "Неуспешно копирање текста: {error}");
+    m_engine.registerEntry("sr_RS", TXT_KEY_ERROR_SAVE, "Неуспешно чување слике: {error}");
+    m_engine.registerEntry("sr_RS", TXT_KEY_ERROR_STDOUT, "Неуспешно писање слике у stdout: {error}");
+    m_engine.registerEntry("sr_RS", TXT_KEY_ERROR_OCR, "Неуспешно препознавање текста: {error}");
+
+    // sr_RS@latin (Serbian Latin)
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_TOOLBAR_COPY, "Kopiraj");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_TOOLBAR_SAVE, "Sačuvaj");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_TOOLBAR_COPY_AND_SAVE, "Kopiraj i sačuvaj");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_TOOLBAR_DONE, "Gotovo");
+
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_OCR_NO_TEXT, "Tekst nije pronađen");
+
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_SETTINGS_ROUNDING, "Zaobljeni uglovi");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_SETTINGS_SHADOW, "Senka");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_SETTINGS_NOTIFY, "Obaveštenje");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_SETTINGS_OCR, "Prepoznavanje teksta");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_SETTINGS_NO_LANGUAGES, "Nema instaliranih jezika");
+
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_NOTIF_SAVED_AND_COPIED, "Sačuvano i kopirano!");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_NOTIF_SAVED, "Sačuvano!");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_NOTIF_COPIED, "Kopirano!");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_NOTIF_DONE, "Gotovo!");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_NOTIF_FAILED, "Snimak ekrana neuspešan");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_NOTIF_STILL_COPIED, "Ipak je kopiran");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_NOTIF_STILL_SAVED, "Ipak je sačuvan: {path}");
+
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_ERROR_BACKEND, "Neuspešno kreiranje bekenda");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_ERROR_NO_OUTPUTS, "Neuspešno hvatanje izlaza");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_ERROR_LAYER, "Neuspešno otvaranje sloja. Da li vaš kompozitor podržava layer-shell?");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_ERROR_TARGET, "Neuspešan snimak ekrana: {error}");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_ERROR_COMPOSE, "Neuspešno kreiranje slike: {error}");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_ERROR_ENCODE, "Neuspešno enkodiranje slike: {error}");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_ERROR_COPY, "Neuspešno kopiranje slike: {error}");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_ERROR_COPY_TEXT, "Neuspešno kopiranje teksta: {error}");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_ERROR_SAVE, "Neuspešno čuvanje slike: {error}");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_ERROR_STDOUT, "Neuspešno pisanje slike u stdout: {error}");
+    m_engine.registerEntry("sr_RS@latin", TXT_KEY_ERROR_OCR, "Neuspešno prepoznavanje teksta: {error}");
 }
 
 std::string I18n::CEngine::localize(eTextKeys key, const translationVarMap& vars) {
